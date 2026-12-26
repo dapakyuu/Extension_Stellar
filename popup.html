@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stellar Controls</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="brand">
+        <img src="icons/icon.svg" alt="Stellar icon" />
+        <div>
+          <h1>Stellar</h1>
+          <p>YouTube Lyric Finder</p>
+        </div>
+      </header>
+
+      <button id="open" class="open-button" type="button">
+        Open Lyrics Panel
+      </button>
+
+      <label class="control-row" for="opacity">
+        <span>Panel Opacity</span>
+        <output id="opacity-value">100%</output>
+      </label>
+      <input
+        id="opacity"
+        type="range"
+        min="30"
+        max="100"
+        step="1"
+        value="100"
+      />
+
+      <label class="toggle-row" for="romaji">
+        <span>Japanese Romaji</span>
+        <input id="romaji" type="checkbox" checked />
+        <span class="switch" aria-hidden="true"></span>
+      </label>
+
+      <footer>
+        <span>Author: Daffa</span>
+        <span>Version 2.0.0</span>
+      </footer>
+      <p id="status" class="status" role="status"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
